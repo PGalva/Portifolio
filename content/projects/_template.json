@@ -1,0 +1,65 @@
+{
+  "_help": "Copy this file to content/projects/<your-slug>.json (lowercase, dashes), put images in public/projects/<your-slug>/, then add { \"slug\": \"<your-slug>\", \"enabled\": true } to index.json. Delete any block you don't need. No dates or durations. Every image needs alt text. Block reference: CONTENT.md",
+  "slug": "your-slug",
+  "name": "Project Name",
+  "card": {
+    "tagline": "One sentence: what it is and for whom.",
+    "tags": ["Mobile App", "UX Research"],
+    "problem": "The problem in 1–2 sentences.",
+    "take": "Your most important decision.",
+    "result": "What came out of it.",
+    "visual": {
+      "type": "image",
+      "src": "/projects/your-slug/cover.jpg",
+      "alt": "Describe what the image shows"
+    },
+    "links": [
+      { "label": "VIEW PROTOTYPE", "href": "https://www.figma.com/proto/..." }
+    ]
+  },
+  "page": {
+    "title": "Big headline,\n==highlighted part.==",
+    "subtitle": "One or two sentences under the headline.",
+    "meta": [
+      { "label": "ROLE", "value": "UX/UI Designer" },
+      { "label": "TOOLS", "value": "Figma · FigJam" },
+      { "label": "CONTEXT", "value": "Vancouver, BC" }
+    ],
+    "hero": {
+      "type": "image",
+      "src": "/projects/your-slug/cover.jpg",
+      "alt": "Describe what the image shows"
+    },
+    "jump": { "label": "jump to outcome", "to": "outcome" },
+    "sections": [
+      {
+        "id": "context",
+        "label": "context",
+        "title": "Section headline",
+        "intro": "Optional short paragraph under the headline.",
+        "blocks": [
+          { "type": "text", "paragraphs": ["A paragraph.", { "text": "**Bold** and ==highlighted== text, in full colour.", "tone": "ink" }] },
+          { "type": "image", "src": "/projects/your-slug/cover.jpg", "alt": "Describe the image", "caption": "Optional caption." }
+        ]
+      },
+      {
+        "id": "research",
+        "label": "research",
+        "title": "What we learned",
+        "blocks": [
+          { "type": "stats", "columns": 3, "items": [{ "value": "3 / 5", "label": "What this number means", "note": "optional small note" }] },
+          { "type": "quote", "label": "USER FEEDBACK", "text": "\"A quote from research.\"" }
+        ]
+      },
+      {
+        "id": "outcome",
+        "label": "outcome",
+        "title": "What changed",
+        "blocks": [
+          { "type": "cards", "columns": 2, "variant": "outline", "numbered": true, "items": [{ "title": "Takeaway one", "body": "Why it matters." }, { "title": "Takeaway two", "body": "Why it matters." }] },
+          { "type": "terminalPanel", "command": "What this project taught me", "quote": "\"One-line lesson.\"", "checks": ["Result one", "Result two"] }
+        ]
+      }
+    ]
+  }
+}

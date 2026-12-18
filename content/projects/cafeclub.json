@@ -1,0 +1,231 @@
+{
+  "slug": "cafeclub",
+  "name": "CafeClub",
+  "card": {
+    "tagline": "Fixing where users get stuck — a usability-led redesign of a Vancouver cafe website.",
+    "tags": ["UX/UI Redesign", "Usability Testing", "Design System"],
+    "problem": "Usability tests showed CafeClub's site working against its users: catering was hard to find, ordering had too many entry points, and drink customization was buried.",
+    "take": "We didn't start over — we fixed the three places people got stuck: the homepage, the menu and the product page.",
+    "result": "A clearer redesign and a developer-ready Figma system, with five complete prototype flows.",
+    "visual": {
+      "type": "image",
+      "src": "/projects/cafeclub/cover.jpg",
+      "alt": "Redesigned CafeClub screens on three phones over a blue gradient"
+    },
+    "links": []
+  },
+  "page": {
+    "title": "Fixing where\n==users get stuck.==",
+    "subtitle": "When users can't find what they need, the whole experience feels harder than it should. We redesigned the key parts of CafeClub to make it clearer, easier and more intuitive.",
+    "meta": [
+      { "label": "TYPE", "value": "UX/UI Redesign" },
+      { "label": "TOOLS", "value": "Figma · Slack · Trello" },
+      { "label": "TEAM", "value": "Collaborative sprint" },
+      { "label": "LOCATION", "value": "Vancouver, BC" }
+    ],
+    "hero": {
+      "type": "image",
+      "src": "/projects/cafeclub/cover.jpg",
+      "alt": "Three stacked iPhone mockups on a blue gradient showing the redesigned CafeClub drink customization, homepage and menu"
+    },
+    "jump": { "label": "jump to outcome", "to": "outcome" },
+    "tocColumns": 4,
+    "sections": [
+      {
+        "id": "challenge",
+        "label": "challenge",
+        "title": "Harder than it should be",
+        "blocks": [
+          {
+            "type": "split",
+            "left": [
+              {
+                "type": "text",
+                "paragraphs": [
+                  "Usability testing showed friction across navigation, ordering and product discovery. People struggled to find catering information, place a pickup order and customize drinks. Instead of starting with visuals, we started where users were getting stuck.",
+                  { "text": "**Goal:** make key services easier to discover, simplify ordering and make menu browsing and customization clear — ==all without starting over.==", "tone": "ink" }
+                ]
+              }
+            ],
+            "right": [
+              {
+                "type": "list",
+                "label": "FRICTION POINTS FOUND",
+                "tone": "warn",
+                "items": [
+                  "Catering information was hard to locate",
+                  "Navigation created confusion across the site",
+                  "The ordering flow was unclear to first-time users",
+                  "Multiple entry points caused hesitation about where to start",
+                  "Customization options were buried and hard to discover"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "research",
+        "label": "research",
+        "title": "We watched real users",
+        "intro": "We tested the existing site with three core tasks. The site was working against users, not with them.",
+        "blocks": [
+          {
+            "type": "gallery",
+            "columns": 2,
+            "items": [
+              { "src": "/projects/cafeclub/before-home.jpg", "alt": "The existing CafeClub homepage in a browser, with catering missing from the top navigation", "caption": "Before — homepage" },
+              { "src": "/projects/cafeclub/before-order.jpg", "alt": "The existing CafeClub ordering page, with a Most popular drinks row and several competing entry points", "caption": "Before — ordering page" }
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "variant": "panel",
+            "items": [
+              { "label": "TASK", "title": "Find catering information", "badge": "Struggled", "body": "Users couldn't find the catering section from the homepage — it wasn't in the navigation." },
+              { "label": "TASK", "title": "Place a pickup order", "badge": "Hesitated", "body": "Multiple entry points: users weren't sure whether to click 'Order Now' or go to the menu first." },
+              { "label": "TASK", "title": "Customize a latte", "badge": "Missed it", "body": "The options existed but went unnoticed. Users assumed the drink came with fixed options." }
+            ]
+          },
+          { "type": "bigStat", "value": "5 issues", "label": "Visible within a single usability session" }
+        ]
+      },
+      {
+        "id": "approach",
+        "label": "approach",
+        "title": "Three places we chose to focus",
+        "intro": "Not aesthetic improvements — ==usability improvements that happen to look better== because they are better organized.",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "variant": "outline",
+            "numbered": true,
+            "items": [
+              { "title": "Homepage", "tag": "CATERING VISIBILITY", "body": "Catering moved into the primary navigation, with a dedicated homepage module. No more hunting." },
+              { "title": "Menu", "tag": "PRODUCT DISCOVERY", "body": "Reorganized categories and a filter system, so users can browse the full menu without overload." },
+              { "title": "Product page", "tag": "CUSTOMIZATION CLARITY", "body": "Every customization dropdown visible above the fold, with clear labels — the first thing users see." }
+            ]
+          },
+          {
+            "type": "image",
+            "src": "/projects/cafeclub/wireframes.jpg",
+            "alt": "Low-fidelity grey wireframes of the redesigned mobile menu, desktop menu and checkout",
+            "caption": "Low-fidelity wireframes of the new structure.",
+            "background": "#FFFFFF"
+          }
+        ]
+      },
+      {
+        "id": "visual-design",
+        "label": "visual design",
+        "title": "A visual language that earns trust",
+        "intro": "Every visual decision was justified by usability: larger text because users needed to read faster, higher contrast because trust is built in seconds, generous spacing because cognitive ease is a feature.",
+        "blocks": [
+          {
+            "type": "split",
+            "balance": "even",
+            "left": [
+              {
+                "type": "palette",
+                "label": "BRAND PALETTE",
+                "colors": [
+                  { "name": "Primary Blue", "hex": "#005890" },
+                  { "name": "Dark Navy", "hex": "#024874" },
+                  { "name": "Deep Navy", "hex": "#001A2A" },
+                  { "name": "Surface", "hex": "#F5F8FB" },
+                  { "name": "White", "hex": "#FFFFFF" }
+                ]
+              }
+            ],
+            "right": [
+              {
+                "type": "typeScale",
+                "label": "TYPE SCALE",
+                "samples": [
+                  { "text": "Heading", "font": "Cormorant", "size": 32, "weight": 700, "note": "Cormorant Bold · 32px" },
+                  { "text": "Interface", "font": "Inter Tight", "size": 16, "weight": 700, "note": "Inter Bold · 16px" },
+                  { "text": "Body text", "font": "Inter Tight", "size": 14, "weight": 400, "note": "Inter Regular · 14px" }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "collaboration",
+        "label": "collaboration",
+        "title": "Built together or not at all",
+        "intro": "Each team member reviewed navigation, typography, colors, layout and user flow — which helped us move faster and stay aligned.",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "variant": "outline",
+            "items": [
+              { "kicker": "$ slack", "title": "Slack", "body": "Daily communication and feedback. Design decisions were discussed before being committed to Figma." },
+              { "kicker": "$ trello", "title": "Trello", "body": "Task assignment and tracking: one card per screen, with reviewers, status and linked Figma frames." },
+              { "kicker": "$ figma --comments", "title": "Figma comments", "body": "Review directly on the canvas, resolved in real time — no separate review meetings." }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "design-system",
+        "label": "design system",
+        "title": "A system built to hand off",
+        "intro": "Organized in Figma so a developer could pick it up without a meeting — structure, behavior and edge cases, not just the happy path.",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "variant": "panel",
+            "size": "sm",
+            "numbered": true,
+            "items": [
+              { "title": "Named layers & frames", "body": "Every element named and grouped by meaning, not position." },
+              { "title": "Reusable components", "body": "Buttons, cards, inputs and navigation exist once and are used everywhere." },
+              { "title": "Shared styles", "body": "Color, text and effect styles centralized — change one, update everywhere." },
+              { "title": "Prototype flows", "body": "Five complete paths: navigation, ordering and checkout, end to end." },
+              { "title": "Component docs", "body": "Behavior rules, button states and variant logic annotated in the file." },
+              { "title": "Responsive notes", "body": "Breakpoint guidance and mobile layout rules for developer handoff." }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prototype",
+        "label": "prototype",
+        "title": "The redesigned pages",
+        "intro": "Each screen solves a specific friction point found in testing.",
+        "blocks": [
+          {
+            "type": "image",
+            "src": "/projects/cafeclub/prototype.jpg",
+            "alt": "Final CafeClub prototype screens on a blue background: homepage, full menu, drink customization, catering request and checkout"
+          }
+        ]
+      },
+      {
+        "id": "outcome",
+        "label": "outcome",
+        "title": "Problem solving, not decoration",
+        "intro": "Good design is not only about making a site look better — it's about understanding users, identifying friction and working as a team to solve real problems. The visual improvements are a byproduct of the structural ones.",
+        "blocks": [
+          {
+            "type": "terminalPanel",
+            "command": "What this project taught us",
+            "quote": "\"Start with where people get stuck. The visual improvements follow naturally.\"",
+            "checks": [
+              "Usability testing revealed what interviews couldn't",
+              "Each redesigned page solves a documented problem",
+              "Design system ready for handoff on day one",
+              "Collaborative tools kept the team moving as one"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

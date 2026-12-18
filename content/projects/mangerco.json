@@ -1,0 +1,248 @@
+{
+  "slug": "mangerco",
+  "name": "Mangerco",
+  "card": {
+    "tagline": "Healthy eating without privilege — finding the cheapest healthy food near you in Vancouver.",
+    "tags": ["Mobile App", "UX Research", "Tree Testing"],
+    "problem": "Most Vancouver residents want to eat healthily, but price and logistics get in the way — especially for international students on tight budgets.",
+    "take": "My first, \"luxury\" version failed users. I went back to the field and rebuilt it around legibility, nearby offers and community tips.",
+    "result": "Pivoted from V1 to V2 — a rebuilt site map with a direct Explore → Nearby Offers path, after tree tests showed 25% and 37.5% direct success.",
+    "visual": {
+      "type": "image",
+      "src": "/projects/mangerco/cover.jpg",
+      "alt": "Mangerco final app screens on a lavender background"
+    },
+    "links": []
+  },
+  "page": {
+    "title": "Healthy eating,\n==without privilege.==",
+    "subtitle": "Mangerco makes healthy eating accessible in Vancouver. A UX journey from developer vanity to data-driven empathy.",
+    "meta": [
+      { "label": "TYPE", "value": "Mobile App — UX/UI" },
+      { "label": "ROLE", "value": "UX/UI Designer" },
+      { "label": "CONTEXT", "value": "Vancouver, BC" },
+      { "label": "OUTCOME", "value": "Pivoted from V1 to V2" }
+    ],
+    "hero": {
+      "type": "image",
+      "src": "/projects/mangerco/cover.jpg",
+      "alt": "Four iPhone mockups of the final Mangerco flow on a lavender background: home with nearby stores and my list, a map of Vancouver with store pins, best sellers, and the login screen"
+    },
+    "jump": { "label": "jump to takeaways", "to": "takeaways" },
+    "sections": [
+      {
+        "id": "context",
+        "label": "context",
+        "title": "A paradox on every shelf",
+        "blocks": [
+          {
+            "type": "split",
+            "left": [
+              {
+                "type": "text",
+                "paragraphs": [
+                  "Most people want to eat healthily, but cost and logistics get in the way. Many Vancouver residents — especially international students on tight budgets — struggle to keep a balanced diet, and junk food is often cheaper and easier to find than fresh produce.",
+                  { "text": "**Mission:** help residents and international students find the ==cheapest healthy food near them==, with price changes from local stores and tips from the community.", "tone": "ink" }
+                ]
+              },
+              {
+                "type": "quote",
+                "label": "NORTH STAR",
+                "text": "\"Eating healthy on a budget shouldn't require privilege. It should require a good app.\""
+              }
+            ],
+            "right": [
+              {
+                "type": "image",
+                "src": "/projects/mangerco/ux-pyramid.jpg",
+                "alt": "FigJam board mapping the UX pyramid — Functional, Reliable, Usable, Convenient, Pleasurable, Meaningful — with colour-coded sticky notes",
+                "caption": "Framing the problem with the UX pyramid in FigJam.",
+                "background": "#FFFFFF"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "problem",
+        "label": "the problem",
+        "title": "The data that forced us to act",
+        "intro": "Desk research to understand how severe the problem was.",
+        "blocks": [
+          {
+            "type": "stats",
+            "columns": 3,
+            "items": [
+              { "value": "40-yr high", "label": "Food price increases in 2022", "note": "straining household budgets" },
+              { "value": "16.9%", "label": "Canadians faced food insecurity", "note": "2022 — up from 12.9% in 2021" },
+              { "value": "24.4%", "label": "BC projected food insecurity", "note": "by 2025" },
+              { "value": "92%", "label": "Canadians value healthy eating", "note": "yet consumption is falling" },
+              { "value": "40%", "label": "Actively adding plant-based foods", "note": "Lower Mainland / BC" },
+              { "value": "65%", "label": "Would eat more plant-based dining out", "note": "if options were available" }
+            ]
+          },
+          {
+            "type": "callout",
+            "label": "OPPORTUNITY",
+            "text": "There is a large, latent demand for healthy eating — held back by price."
+          }
+        ]
+      },
+      {
+        "id": "audience",
+        "label": "audience",
+        "title": "Who we were designing for",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 2,
+            "variant": "outline",
+            "items": [
+              { "value": "155,000", "valueLabel": "student arrivals in Vancouver expected by 2026", "title": "Exchange students", "body": "They need groceries, want to spend less and keep healthy habits. They feel disconnected and look for local hacks to navigate a new city." },
+              { "value": "2015 → 2023", "valueLabel": "declining vegetable and fruit consumption", "title": "Vancouver residents", "body": "Daily consumption varies by age — lowest among 18–34, highest at 65+ — but the decline shows a universal need to save on groceries." }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "first-version",
+        "label": "the first version",
+        "title": "When elegance became a barrier",
+        "intro": "My first draft was aesthetically ambitious — and a failure of UX empathy. ==I was thinking as a developer, not as a hungry student navigating a new city.==",
+        "blocks": [
+          {
+            "type": "image",
+            "src": "/projects/mangerco/v1-screens.jpg",
+            "alt": "Mangerco version one: a dark purple splash and three screens in the heavy dark-purple palette with an all-caps display font, next to two lighter lavender iterations",
+            "caption": "V1 — the \"luxury grocery\" direction that tested poorly.",
+            "background": "#FFFFFF"
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "variant": "panel",
+            "items": [
+              {
+                "kicker": "- v1 · the failure",
+                "kickerTone": "warn",
+                "swatches": ["#753696", "#7F62AE"],
+                "body": "**Heavy purple** (Rebecca Purple #753696) and **Arboreto** display type.",
+                "note": "Intimidating · illegible · dark-pattern vibes"
+              },
+              {
+                "kicker": "+ v2 · the solution",
+                "tone": "accent",
+                "swatches": ["#10002B", "#7F62AE", "#FFFFFF"],
+                "body": "**Soft amethyst** palette and **Work Sans** type.",
+                "note": "Accessible · legible · warm and approachable"
+              }
+            ]
+          },
+          {
+            "type": "quote",
+            "label": "THE PIVOT — USER FEEDBACK",
+            "labelTone": "warn",
+            "size": "md",
+            "text": "\"The entire design looked heavy and intimidating in a context about hunger and finding help through community tips.\""
+          }
+        ]
+      },
+      {
+        "id": "research",
+        "label": "research & rebuild",
+        "title": "Back to the field",
+        "intro": "We rebuilt the experience around real user needs. Run a step to see what it found.",
+        "blocks": [
+          {
+            "type": "terminalTabs",
+            "label": "Research steps",
+            "items": [
+              {
+                "cmd": "ethnography",
+                "title": "Ethnographic research",
+                "body": "I went into the field and observed shoppers in stores like London Drugs and Whole Foods. They are hurried, keep their lists on their phones, and rarely ask for help with prices. Location is a deciding factor.",
+                "finding": "opportunity: a push notification when you are near a deal.",
+                "src": "/projects/mangerco/affinity-map.jpg",
+                "alt": "FigJam affinity map clustering survey responses into three groups, ending in green notes about price being the deciding factor"
+              },
+              {
+                "cmd": "persona",
+                "title": "Rebuilding the persona",
+                "body": "My first persona, \"John\", was full of bias. After survey-based research we created Maria Kawamoto Silva: hurried, casual on her phone, and trusting word-of-mouth tips from friends.",
+                "finding": "need: discover local discounts and organise a list fast.",
+                "src": "/projects/mangerco/persona.jpg",
+                "alt": "Persona board for Maria Kawamoto Silva, a 29-year-old marketing exchange student, with her background and goals surrounded by research notes"
+              },
+              {
+                "cmd": "tree-testing",
+                "title": "Card sorting & tree testing",
+                "body": "Early usability tests exposed severe information architecture flaws, and comparing prices failed often because few options were nearby. We rebuilt the site map from V1 to V2.",
+                "finding": "fix: a direct path, Explore → Nearby Offers.",
+                "bars": [
+                  { "label": "Task 1 · direct success", "value": "25%" },
+                  { "label": "Task 2 · direct success", "value": "37.5%" }
+                ],
+                "note": "Site map V1 → V2: Explore → Nearby Offers"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "final-design",
+        "label": "the final design",
+        "title": "The design that finally worked",
+        "intro": "Users' pain points and iterative testing turned the \"luxurious\" failure into a soft, accessible and efficient tool.",
+        "blocks": [
+          {
+            "type": "split",
+            "align": "center",
+            "balance": "even",
+            "left": [
+              {
+                "type": "image",
+                "src": "/projects/mangerco/final-home.jpg",
+                "alt": "Angled iPhone mockup of the redesigned Mangerco home screen, listing nearby stores and current deals",
+                "maxWidth": 520
+              }
+            ],
+            "right": [
+              {
+                "type": "cards",
+                "columns": 2,
+                "variant": "panel",
+                "size": "sm",
+                "items": [
+                  { "kicker": "COLOR", "title": "Soft and approachable", "body": "Dark Amethyst #10002B and Dusky Violet #7F62AE with clean white — serenity instead of luxury." },
+                  { "kicker": "TYPE", "title": "Safe typography", "body": "Work Sans for legibility when scanning deals quickly." },
+                  { "kicker": "LAYOUT", "title": "Responsive auto layout", "body": "Vitrines, padding and gaps adapt across mobile, tablet and desktop." },
+                  { "kicker": "FLOW", "title": "Simplified flow V2", "body": "A contained cycle: Nearby Offers from Home or Explore, filtered by Community or Products." }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "takeaways",
+        "label": "takeaways",
+        "title": "Three things that changed everything",
+        "intro": "Having the platform is not enough — the design has to fit into the customer's routine.",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 1,
+            "variant": "outline",
+            "size": "lg",
+            "numbered": true,
+            "items": [
+              { "title": "Data over intuition", "body": "Every data point is useful. Don't trust your intuition about human behaviour — go into the field, run surveys, and let the numbers challenge your assumptions." },
+              { "title": "Failure is necessary", "body": "The heavy purple, \"luxurious\" design had to fail. Its feedback moved my mindset from aesthetic sophistication to legibility, safe visuals and accessibility." },
+              { "title": "Iteration and testing are critical", "body": "Tree testing exposed the architecture flaws before we restructured, and ethnography showed that users value price reputation over brand loyalty — buying from small local grocers more than large chains." }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

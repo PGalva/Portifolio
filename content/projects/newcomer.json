@@ -1,0 +1,243 @@
+{
+  "slug": "newcomer",
+  "name": "Newcomer",
+  "card": {
+    "tagline": "Nobody should land alone — a hyper-local social network for your first months in BC.",
+    "tags": ["Social", "Mobile App", "UX Research", "AI Engineer", "Design"],
+    "problem": "Newcomers to BC find documents on official portals, but the help that actually works comes from people who arrived before them — and today it is scattered across noisy WhatsApp and Facebook groups.",
+    "take": "Utility is the catalyst, connection is the centre: every bureaucratic question becomes the start of a conversation with a veteran.",
+    "result": "A clickable Figma MVP — 11 screens in light and dark mode, scoped with MoSCoW to 4 must-have features.",
+    "visual": {
+      "type": "phones",
+      "background": "linear-gradient(135deg, #FF9A62 0%, #F7B79A 45%, #C9B3F2 100%)",
+      "images": [
+        { "src": "/projects/newcomer/survival-hub.png", "alt": "Newcomer Survival Hub screen", "shift": "40px" },
+        { "src": "/projects/newcomer/home-feed.png", "alt": "Newcomer home feed screen", "shift": "8px" },
+        { "src": "/projects/newcomer/map-events.png", "alt": "Newcomer map and events screen", "shift": "40px" }
+      ]
+    },
+    "links": [
+      { "label": "VIEW PROTOTYPE", "href": "https://www.figma.com/proto/JBpY6QQaNVYoR0VeVlfdGX/Newcomer?node-id=77-212&p=f&t=UmqPf0Zpx072k2yM-1&scaling=min-zoom&content-scaling=fixed&page-id=35%3A30&starting-point-node-id=77%3A205&show-proto-sidebar=1" }
+    ]
+  },
+  "page": {
+    "title": "Nobody should\n==land alone.==",
+    "subtitle": "A hyper-local social network that turns the loneliest weeks of moving abroad into the first chapter of a community.",
+    "meta": [
+      { "label": "ROLE", "value": "Product Designer — research to prototype" },
+      { "label": "SCOPE", "value": "Mobile MVP · Vancouver & West Vancouver" },
+      { "label": "TOOLS", "value": "FigJam · Google Forms · Figma · Figma Make · Claude" }
+    ],
+    "hero": {
+      "type": "phones",
+      "background": "linear-gradient(135deg, #FF9A62 0%, #F7B79A 45%, #C9B3F2 100%)",
+      "size": "lg",
+      "images": [
+        { "src": "/projects/newcomer/survival-hub.png", "alt": "Newcomer Survival Hub screen with a first-weeks document checklist", "shift": "60px" },
+        { "src": "/projects/newcomer/home-feed.png", "alt": "Newcomer home feed with questions from newcomers answered by veterans", "shift": "20px" },
+        { "src": "/projects/newcomer/map-events.png", "alt": "Newcomer map of West Vancouver with nearby hangouts to join", "shift": "60px" }
+      ]
+    },
+    "jump": { "label": "jump to prototype", "to": "whats-next" },
+    "sections": [
+      {
+        "id": "where-it-started",
+        "label": "where it started",
+        "align": "center",
+        "titleSize": "md",
+        "title": "When I landed in Vancouver, the answers didn't come from a government website. They came from ==people from home.==",
+        "blocks": [
+          {
+            "type": "text",
+            "align": "center",
+            "paragraphs": [
+              "Brazilians who had arrived before me told me what to do first. That's the moment the new country stopped feeling like a puzzle — and started feeling like a place. The real support system for newcomers is people, not portals."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "research",
+        "label": "research",
+        "title": "Information exists. Connection doesn't.",
+        "intro": "A short survey with newcomers. A small sample, so I treat it as a signal, not proof — but the signal was clear.",
+        "blocks": [
+          {
+            "type": "stats",
+            "columns": 3,
+            "size": "lg",
+            "items": [
+              { "value": "0 / 5", "label": "arrived fully knowing which official documents they needed (BC ID, MSP)." },
+              { "value": "3 / 5", "label": "had to learn the basics first: SkyTrain, Compass Card, SIM card and SIN number." },
+              { "value": "4 / 5", "label": "found their community through scattered tools: Facebook groups, Meetup, Bumble, JP Canada." }
+            ]
+          },
+          {
+            "type": "quote",
+            "align": "center",
+            "text": "\"I joined several Facebook groups, but I've never made genuine connections with anyone there.\"",
+            "cite": "— survey respondent"
+          }
+        ]
+      },
+      {
+        "id": "concept",
+        "label": "concept",
+        "title": "A social network for your first months abroad",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "variant": "outline",
+            "items": [
+              { "label": "GOAL", "body": "Unite students and newcomers with their new diaspora: people from the same cultural group, and the practical answers those people already know." },
+              { "label": "AUDIENCE", "body": "Newcomers aged 18–50 — students and work-permit holders — starting in Vancouver and West Vancouver. Groups overlap: a Brazilian can also join Latin American circles." },
+              { "label": "BRAND VIBE", "body": "A warm, organised safe harbour. Sunset gradient, rounded Montserrat type, light and dark modes." }
+            ]
+          },
+          {
+            "type": "banner",
+            "eyebrow": "THE CORE IDEA",
+            "title": "Utility is the catalyst.\nConnection is the centre.",
+            "body": "Bureaucracy stops being a lonely obstacle and becomes the first topic of a conversation — one that can turn into a friendship.",
+            "background": "linear-gradient(135deg, #FF9A62 0%, #F7B79A 45%, #C9B3F2 100%)",
+            "color": "#1E2A4A",
+            "font": "Montserrat"
+          }
+        ]
+      },
+      {
+        "id": "hardest-part",
+        "label": "the hardest part",
+        "title": "When everything feels essential",
+        "intro": "MVP scope and information architecture. Documents, Q&A, events, maps, groups, chat — I couldn't tell which parts were the core of the product. The risk: ==an \"immigration portal with a chat\".==",
+        "blocks": [
+          {
+            "type": "steps",
+            "columns": 3,
+            "items": [
+              { "title": "Write one guiding principle", "body": "Connection is the centre; utility is the catalyst. Every feature had to move people closer to each other." },
+              { "title": "Prioritise with MoSCoW", "body": "Four must-haves made the MVP. The rest waited." },
+              { "title": "Organise around the journey", "body": "Arrive → Orient → Connect. The home splits into two tabs: Questions & Help and Hangouts & Buddies." }
+            ]
+          },
+          {
+            "type": "chips",
+            "label": "MUST-HAVES",
+            "items": ["Location selector", "Survival Hub", "Hyperlocal Q&A feed", "Profile with time in residence"]
+          }
+        ]
+      },
+      {
+        "id": "key-features",
+        "label": "key features",
+        "title": "Four features, one journey",
+        "intro": "Run a feature to see its screen.",
+        "blocks": [
+          {
+            "type": "featureCarousel",
+            "path": "~/newcomer/features",
+            "items": [
+              { "cmd": "survival-hub", "title": "Survival Hub", "body": "A step-by-step checklist for the first weeks — MSP, SIN, a bank with no credit history — plus alerts about traps only veterans know.", "value": "you know what to do first.", "src": "/projects/newcomer/survival-hub.png", "alt": "Survival Hub screen: 2 of 5 done progress card, a Community button, and a document checklist with Apply for MSP, Get your SIN and Open a bank account" },
+              { "cmd": "hyperlocal-qa", "title": "Hyperlocal Q&A", "body": "\"Ask your neighbours anything.\" Answers come from veterans labelled by time in BC, with the most helpful on top.", "value": "real, local, trusted answers.", "src": "/projects/newcomer/home-feed.png", "alt": "Home feed screen: Questions and Help tab, an ask-your-neighbours field, topic filters, and questions from newcomers answered by veterans" },
+              { "cmd": "map-hangouts", "title": "Map & Hangouts", "body": "Events happening near you — coffee at Ambleside Beach, a newcomers' hike at Lighthouse Park — joined in one tap.", "value": "from an answer to a meeting.", "src": "/projects/newcomer/map-events.png", "alt": "Map and Events screen: West Vancouver map with people pins and a Happening near you sheet listing Coffee at Ambleside Beach and a Newcomers hike at Lighthouse Park, each with a Join button" },
+              { "cmd": "groups-buddies", "title": "Groups & buddies", "body": "Cultural and neighbourhood groups — BrasaNada, Latam BC WestVan, Latinas in Business — and direct messages with people who've been there.", "value": "a sense of belonging.", "src": "/projects/newcomer/messages.png", "alt": "Messages screen: community groups and direct messages with other newcomers and veterans" }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "app-flow",
+        "label": "the app flow",
+        "title": "Arrive, orient, connect",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "variant": "panel",
+            "numbered": true,
+            "items": [
+              { "title": "Arrive", "body": "Land softly and tell us where you are settling.", "chips": ["Splash", "Welcome", "Login / Sign up", "Location"] },
+              { "title": "Orient", "body": "Know what to do first, and who to ask.", "chips": ["Survival Hub", "Home feed", "Question thread"] },
+              { "title": "Connect", "body": "Turn answers into plans and plans into friends.", "chips": ["Map & Events", "Messages & groups", "Group chat", "Profile"] }
+            ]
+          },
+          { "type": "note", "text": "Every screen designed in light and dark mode." }
+        ]
+      },
+      {
+        "id": "how-its-different",
+        "label": "how it's different",
+        "title": "Where newcomers go today",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": ["PLATFORM", "WHAT IT DOES WELL", "WHAT A NEWCOMER STILL MISSES"],
+            "highlightLast": true,
+            "rows": [
+              ["WhatsApp groups", "Fast, familiar, same language", "Chaotic, spam, nothing is searchable"],
+              ["Facebook groups", "Large communities", "Hard to turn posts into real friendships"],
+              ["InterNations", "Global expat events", "Feels corporate and cold; for settled expats"],
+              ["Canoo", "Free cultural passes for new citizens and PRs", "No peer help; not for students or work permits"],
+              ["Welcome to Canada", "Settlement information", "Information without people, not hyperlocal"],
+              ["Newcomer", "Cultural identity + hyperlocal answers", "Warm, organised, safe from scams"]
+            ]
+          },
+          {
+            "type": "text",
+            "align": "center",
+            "size": "statement",
+            "paragraphs": [
+              { "text": "WhatsApp is chaotic. InterNations is corporate. ==Newcomer is the warm, organised safe harbour for the first months.==", "tone": "ink" }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ai-and-tools",
+        "label": "ai and tools",
+        "title": "AI as a co-pilot, not the designer",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 2,
+            "variant": "outline",
+            "items": [
+              { "kicker": "where ai helped", "kickerTone": "muted", "bullets": ["**Claude** — a sparring partner to brainstorm and organise ideas.", "**Figma Make** — inspiration for components and for structuring auto layout."] },
+              { "kicker": "what stayed mine", "tone": "mark", "bullets": ["The colour palette, the visual direction and the screen models.", "The research, the persona and every scope decision."] }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "whats-next",
+        "label": "what's next",
+        "title": "If I kept building Newcomer",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 2,
+            "variant": "outline",
+            "items": [
+              { "title": "A Portuguese version", "body": "The first weeks are when your English feels most fragile. Help should come in your own language." },
+              { "title": "Incentives for introverts", "body": "Gentle, low-pressure ways to take part, so connection isn't only for the outgoing." },
+              { "title": "Events and hubs", "body": "Let the community create its own events and hubs, so the app grows with the people in it." },
+              { "title": "Tell the story on Medium", "body": "An article on how social network design can create belonging — using Newcomer as the case study." }
+            ]
+          },
+          {
+            "type": "terminalPanel",
+            "command": "$ open newcomer --prototype",
+            "title": "Walk through a newcomer's first week.",
+            "button": {
+              "label": "Open the Figma prototype",
+              "href": "https://www.figma.com/proto/JBpY6QQaNVYoR0VeVlfdGX/Newcomer?node-id=77-212&p=f&t=UmqPf0Zpx072k2yM-1&scaling=min-zoom&content-scaling=fixed&page-id=35%3A30&starting-point-node-id=77%3A205&show-proto-sidebar=1",
+              "background": "linear-gradient(135deg, #FF9A62 0%, #F7B79A 45%, #C9B3F2 100%)",
+              "color": "#1E2A4A"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

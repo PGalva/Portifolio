@@ -1,0 +1,57 @@
+{
+  "_help": "Text for the Home page, intro, whoami and contact. **bold** and ==highlight== work in most text fields.",
+  "meta": {
+    "title": "Pedro Barbosa — UX Engineer",
+    "description": "Pedro Barbosa, UX Engineer in Vancouver, BC. Five years building production backend systems, now designing the products that sit on top of them."
+  },
+  "prompt": "pedro@vancouver",
+  "hero": {
+    "name": "PEDRO\nBARBOSA",
+    "meta": [
+      { "label": "ROLE", "value": "UX Engineer" },
+      { "label": "BACKGROUND", "value": "Rails · Java · RabbitMQ" },
+      { "label": "OPEN TO WORK", "value": "Vancouver, BC" }
+    ],
+    "photo": {
+      "src": "/pedro.jpg",
+      "alt": "Pedro Barbosa smiling, with curly hair, in front of snowy pine trees"
+    },
+    "text": "I design interfaces ==and I ship them.== Five years building production backend systems (Rails, Java, RabbitMQ), now designing the products that sit on top of them. Based in Vancouver, BC."
+  },
+  "intro": [
+    { "type": "type", "prefix": "$ ", "text": "ssh visitor@pedrobarbosa", "kind": "cmd" },
+    { "type": "print", "lines": [
+      { "text": "Connecting to Vancouver, BC…", "kind": "muted" },
+      { "text": "Connection established.", "kind": "accent" }
+    ] },
+    { "type": "type", "prefix": "$ ", "text": "./portfolio --start", "kind": "cmd" },
+    { "type": "print", "lines": [
+      { "text": "[ok] backend    Rails · Java · RabbitMQ", "kind": "ok" },
+      { "text": "[ok] design     research · UI · accessibility", "kind": "ok" },
+      { "text": "[ok] shipping   React · Vite · shadcn", "kind": "ok" },
+      { "text": "", "kind": "muted" }
+    ] },
+    { "type": "type", "prefix": "", "text": "Hi, I'm Pedro Barbosa — UX Engineer.", "kind": "hello" },
+    { "type": "type", "prefix": "", "text": "I design interfaces and I ship them.", "kind": "accentBig" }
+  ],
+  "whoamiLines": [
+    "Pedro Barbosa — UX Engineer",
+    "5 yrs backend · Rails · Java · RabbitMQ → now design"
+  ],
+  "projectsTitle": "Selected work",
+  "whoami": {
+    "title": "From backend to the interface",
+    "items": [
+      { "label": "backend", "body": "Production systems in Rails, Java and RabbitMQ at ZeeNow, PETZ and Locaweb." },
+      { "label": "design", "body": "UX research, interface design and accessibility, built on a Computer Engineering degree." },
+      { "label": "now", "body": "Designing interfaces and shipping them, in React, Vite and shadcn." }
+    ]
+  },
+  "contact": {
+    "title": "Let's build something.",
+    "email": "[SEU EMAIL]",
+    "emailLabel": "Get in touch",
+    "linkedin": "https://linkedin.com/in/pedrogalva"
+  },
+  "footer": "© 2026 Pedro Barbosa"
+}

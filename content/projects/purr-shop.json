@@ -1,0 +1,242 @@
+{
+  "slug": "purr-shop",
+  "name": "Purr·Shop",
+  "card": {
+    "tagline": "Designing for digital inclusion — an accessible pet e-commerce for senior owners.",
+    "tags": ["Accessibility", "E-commerce", "Usability Testing", "Framer"],
+    "problem": "1 in 5 online shoppers over 60 abandon their cart when an interface gets in their way: nested menus, tiny text and an unfamiliar checkout.",
+    "take": "Design for the user with the most friction: four distraction-free \"doors\", plain language and a single-column checkout.",
+    "result": "100% task success on auto-refill and checkout in public testing, shipped as a Framer prototype.",
+    "visual": {
+      "type": "image",
+      "src": "/projects/purr-shop/cover.png",
+      "alt": "Two phones on a coral background showing Purr·Shop: a product page with price and Add to Cart button, and the Order Confirmed screen"
+    },
+    "links": []
+  },
+  "page": {
+    "kicker": "$ cat purr-shop/README.md · case study",
+    "title": "Designing for\n==Digital Inclusion==",
+    "subtitle": "An accessible e-commerce platform for senior pet owners — built in Figma, tested in public, shipped in Framer.",
+    "meta": [
+      { "label": "ROLE", "value": "UX/UI Designer & Framer Developer" },
+      { "label": "TEAM", "value": "5 Designers" },
+      { "label": "TOOLS", "value": "Figma · Framer" }
+    ],
+    "hero": {
+      "type": "image",
+      "src": "/projects/purr-shop/cover.png",
+      "alt": "Two phones on a coral background showing Purr·Shop: the Nutrience Infusion product page with price and Add to Cart button, and the Order Confirmed screen"
+    },
+    "jump": { "label": "jump to takeaway", "to": "takeaway" },
+    "sections": [
+      {
+        "id": "challenge",
+        "label": "challenge",
+        "title": "Accessibility Was the Brief",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 2,
+            "variant": "panel",
+            "numbered": true,
+            "items": [
+              { "title": "Complex interfaces push seniors away.", "body": "Nested menus and visual clutter turn a simple task into a maze." },
+              { "title": "Tiny text creates real friction.", "body": "Low contrast and small type turn browsing into a chore." },
+              { "title": "Unfamiliar checkout breeds anxiety.", "body": "Unclear steps and hidden options stall the sale right at the finish line." },
+              { "title": "The upside is real.", "body": "Adults 60+ control significant purchasing power — design for the user with the most friction, and everyone else benefits too." }
+            ]
+          },
+          {
+            "type": "callout",
+            "label": "NORTH STAR",
+            "italic": true,
+            "text": "Become the most accessible and trusted pet platform for elderly users — converting interface clarity into loyalty and reducing support overhead."
+          },
+          {
+            "type": "statButton",
+            "value": "1 in 5",
+            "text": "shoppers over 60 abandon their cart over interface complexity",
+            "dialog": {
+              "title": "Why We Built Around This Number",
+              "body": "1 in 5 online shoppers over 60 abandon their cart when an interface gets in their way — not because they don't want to buy, but because the experience wasn't built with them in mind. This single number became our success metric: every decision in this sprint was tested against whether it removed friction for exactly this user.",
+              "button": "Got it"
+            }
+          }
+        ]
+      },
+      {
+        "id": "constraints",
+        "label": "constraints",
+        "title": "The Questions We Asked Before Drawing a Single Line",
+        "intro": "To avoid designing in a vacuum, we turned our three biggest risks into pessimistic sprint questions. They forced us to anticipate failure before writing a single pixel.",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "variant": "outline",
+            "numbered": true,
+            "items": [
+              { "title": "How do we make the interface intuitive so seniors don't feel overwhelmed?", "answer": "Large touch targets, high contrast, zero nested menus." },
+              { "title": "How can we streamline checkout to minimize cognitive load and multi-step fatigue?", "answer": "A single-column, step-by-step flow. No sidebars, no distractions." },
+              { "title": "How do we build digital trust for users who are skeptical of online payment?", "answer": "Prominent security badges, 'show/hide' card number toggle, reassuring copy." }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "architecture",
+        "label": "architecture",
+        "title": "The Four Doors We Built",
+        "intro": "Through a collaborative Four-Step Sketch phase, we aligned on a distraction-free flow. Each \"door\" was designed so a senior user could complete it independently, without support, without reading instructions.",
+        "blocks": [
+          {
+            "type": "steps",
+            "columns": 4,
+            "connector": true,
+            "items": [
+              { "title": "Category Landing", "body": "Large, high-contrast icons. No nested text menus. One tap to the right place." },
+              { "title": "Product Grid", "body": "Clean list layout with oversized typography. Optimized for scanning, not scrolling." },
+              { "title": "Product Page", "body": "Plain language: 'Deliver this bag every month' instead of 'Subscribe & Save'." },
+              { "title": "Single-Column Cart", "body": "A linear, guided payment flow. One step at a time. No dead ends." }
+            ]
+          },
+          { "type": "bigStat", "value": "4 steps", "label": "From landing to purchase, no dead ends" }
+        ]
+      },
+      {
+        "id": "process",
+        "label": "process",
+        "title": "Five Minds Around One Problem",
+        "intro": "Before aligning on any direction, each of our five designers attacked the problem independently. This enforced divergent thinking — no anchoring, no groupthink. After individual exploration, we used dot voting to surface the strongest patterns across all five approaches.",
+        "blocks": [
+          {
+            "type": "sketches",
+            "hint": "tap a designer to see their sketch",
+            "items": [
+              { "name": "Mew", "focus": "Navigation flow · Category landing", "color": "#C8643B", "src": "/projects/purr-shop/sketch-mew.png", "alt": "Mew's hand-drawn wireframes: eight phone screens from search and shop-by-pet, through order-again, cart and account, to a shipping tracker" },
+              { "name": "Saulo", "focus": "Payment mechanic · Buy-again flow", "color": "#2F4A7A", "src": "/projects/purr-shop/sketch-saulo.png", "alt": "Saulo's sketches: an easy Buy Again button for recurring payment, and a flow asking when the delivery will come, with a calendar and day and hour picker" },
+              { "name": "Saul", "focus": "Cognitive load · Category architecture", "color": "#8FA98B", "src": "/projects/purr-shop/sketch-saul.png", "alt": "Saul's sketches: big Dog and Cat icons, clear categories, where to deliver, payment method, with the note: avoid at all cost for the user to feel overwhelmed" },
+              { "name": "Minserkim", "focus": "Step-by-step senior flow · Main page", "color": "#D9C3A0", "src": "/projects/purr-shop/sketch-minserkim.png", "alt": "Minserkim's sketches: a quick step-by-step flow for seniors with a search bar and payment methods, and a main page with For Cat and For Dog, new products, a coupon and an Any Help button" },
+              { "name": "Pedro", "focus": "Product vitrine · Full storyboard", "color": "#F3EBDD", "src": "/projects/purr-shop/sketch-pedro.png", "alt": "Pedro's sketches: landing page, categories, a product vitrine with price, name and Add to Buy, and a full storyboard from product to cart, payment and confirmation" }
+            ]
+          },
+          { "type": "bigStat", "value": "5", "label": "Designers — zero shared assumptions before first sketch" }
+        ]
+      },
+      {
+        "id": "phase-a",
+        "label": "phase a",
+        "kicker": "phase a · internal",
+        "title": "We Walked Through Our Own Design Like a 72-Year-Old",
+        "intro": "Before involving external users, we ran an internal cognitive walkthrough against a strict senior persona: 72 years old, uses reading glasses, easily frustrated by hidden navigation. We tasked ourselves with completing the purchase scenario without skipping ahead or using prior knowledge.",
+        "blocks": [
+          {
+            "type": "split",
+            "align": "center",
+            "left": [
+              {
+                "type": "iconList",
+                "label": "RED FLAGS FOUND",
+                "items": [
+                  { "title": "Redundant header", "body": "Both 'Store' and 'Shop' buttons caused confusion about where to tap." },
+                  { "title": "Text too small", "body": "Description copy was still below comfortable reading size for most seniors." },
+                  { "title": "Red 'Proceed' button", "body": "Users froze. Red = Cancel or Error. Immediate cognitive block." }
+                ]
+              }
+            ],
+            "right": [
+              { "type": "bigStat", "value": "3", "tone": "warn", "size": "xl", "label": "Critical red flags caught before a single external user saw the prototype" }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "phase-b",
+        "label": "phase b",
+        "kicker": "phase b · external",
+        "title": "Five Strangers, Three Tasks, One Uncomfortable Truth",
+        "intro": "We took our prototype to public spaces. Participants: Toa, Carlos, Nicolas, Pin, and Amish. The scenario: buy a 30lb bag of dry food for a dog named Barnaby, set up auto-refill, and check out. The results forced three major design revisions.",
+        "blocks": [
+          {
+            "type": "table",
+            "columns": ["TASK", "SUCCESS", "INSIGHT", "BUSINESS IMPACT"],
+            "rows": [
+              ["Product Discovery", { "value": "80%", "bar": true, "tone": "warn" }, "Users loved the large 'Shop Now' button, but the cart icon was hard to find. Oversized product images caused excessive vertical scrolling.", "High search friction = bounce before product found."],
+              ["Auto-Refill Toggle", { "value": "100%", "bar": true, "tone": "accent" }, "Replacing jargon with plain language ('Deliver every month') produced a flawless completion rate. No guidance needed.", "Major win: transparent copy directly drives recurring subscription revenue."],
+              ["Single-Column Checkout", { "value": "100%", "bar": true, "tone": "accent" }, "The linear layout kept users hyper-focused. Credit card entry caused anxiety — no visible security badges.", "Anxiety at checkout is the #1 cause of drop-off. Trust = conversion."]
+            ]
+          },
+          { "type": "bigStat", "value": "100%", "label": "Task completion on auto-refill and checkout — first time any prototype hit this" }
+        ]
+      },
+      {
+        "id": "iterations",
+        "label": "iterations",
+        "title": "What the Numbers Demanded We Change",
+        "intro": "Testing data didn't sit in a report — it directly shaped every production decision in Framer. Each change maps to a specific friction point observed during testing.",
+        "blocks": [
+          {
+            "type": "beforeAfter",
+            "items": [
+              { "before": "Red 'Proceed' button", "after": "Accessible green CTA", "why": "Red triggered cognitive freeze — users associated it with Cancel/Error." },
+              { "before": "Small menu text", "after": "Larger baseline font, max contrast", "why": "Seniors struggled to read without leaning in or using glasses." },
+              { "before": "Redundant 'Store + Shop' header", "after": "Single, streamlined navigation", "why": "Duplicate links created confusion about which path was correct." },
+              { "before": "No security indicators", "after": "Badges, trust seals, show/hide toggle", "why": "Credit card anxiety is the #1 cause of checkout abandonment." }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prototype",
+        "label": "prototype",
+        "title": "The Prototype We Shipped to Framer",
+        "intro": "A production-ready design built in Figma and implemented in Framer, with responsive behaviors and every accessibility decision baked into the component structure.",
+        "blocks": [
+          {
+            "type": "image",
+            "src": "/projects/purr-shop/prototype-map.png",
+            "alt": "Figma prototype map of Purr·Shop: the mobile home page and product page, the step-by-step checkout screens (cart, delivery schedule, contact information, shipping address, payment) and the Order Confirmed screen, plus the desktop Search and Shop Hub",
+            "caption": "Prototype map — home, product page, step-by-step checkout and order confirmation."
+          }
+        ]
+      },
+      {
+        "id": "takeaway",
+        "label": "takeaway",
+        "title": "Accessible Design Is Just Good Business",
+        "blocks": [
+          {
+            "type": "text",
+            "size": "lg",
+            "paragraphs": [
+              { "text": "Designing for accessibility isn't about limiting the UI or making it look boring — it's about making it ==universally clear==. By removing aggressive e-commerce gimmicks (countdown timers, endless filters, tiny text) we created an experience that feels safe, familiar, and empowering for older adults. The business case writes itself: optimize for the user with the highest friction, and you've built a smoother funnel for every demographic.", "tone": "ink" }
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 1,
+            "variant": "outline",
+            "size": "lg",
+            "numbered": true,
+            "items": [
+              { "title": "Speed Means Nothing Without Listening", "body": "A tight sprint is not enough time to argue — but it's not an excuse to stop listening either. Each of the five designers explored the problem independently before we converged, and the pattern that actually worked (the \"four doors\" architecture) came from dot-voting across all five sketches, not from whoever spoke first or loudest. Under a tight deadline, listening becomes more important, not less — the idea you skip to save time might be the one that would've worked." },
+              { "title": "AI as a Thinking Partner, Not a Shortcut", "body": "Five parallel explorations, two rounds of testing, and a running iteration log produced more raw notes than a short sprint leaves time to process by hand. We used AI to organize that material — turning walkthrough observations into the \"Red Flags Found\" list and testing-session notes into the task/success/insight/business-impact table — so the team spent its limited hours deciding, not transcribing." }
+            ]
+          },
+          {
+            "type": "terminalPanel",
+            "command": "03 · Accessibility Is a Compounding Advantage",
+            "quote": "\"Accessible design is not a constraint. It is a compounding competitive advantage.\"",
+            "checks": [
+              "WCAG-compliant from day one",
+              "100% task success on checkout",
+              "Zero support calls from test participants",
+              "Auto-refill: 100% completion — recurring revenue secured"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
