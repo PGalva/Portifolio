@@ -11,7 +11,7 @@ content/
     mangerco.json         one file per project
     newcomer.json
     cafeclub.json
-    purr-shop.json        (enabled: false → hidden)
+    purr-shop.json
 public/
   pedro.jpg
   projects/<slug>/        images for each project

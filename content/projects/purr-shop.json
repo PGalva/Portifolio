@@ -9,7 +9,7 @@
     "result": "100% task success on auto-refill and checkout in public testing, shipped as a Framer prototype.",
     "visual": {
       "type": "image",
-      "src": "/projects/purr-shop/cover.png",
+      "src": "/projects/purr-shop/cover.webp",
       "alt": "Two phones on a coral background showing Purr·Shop: a product page with price and Add to Cart button, and the Order Confirmed screen"
     },
     "links": []
@@ -25,7 +25,7 @@
     ],
     "hero": {
       "type": "image",
-      "src": "/projects/purr-shop/cover.png",
+      "src": "/projects/purr-shop/cover.webp",
       "alt": "Two phones on a coral background showing Purr·Shop: the Nutrience Infusion product page with price and Add to Cart button, and the Order Confirmed screen"
     },
     "jump": { "label": "jump to takeaway", "to": "takeaway" },
