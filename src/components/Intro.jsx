@@ -26,8 +26,8 @@ export default function Intro({ steps, onDone }) {
 
     const run = (k) => {
       if (k >= steps.length) {
-        later(() => setOpacity(0), 1200);
-        later(finish, 1950);
+        later(() => setOpacity(0), 700);
+        later(finish, 1150);
         return;
       }
       const s = steps[k];
@@ -40,16 +40,16 @@ export default function Intro({ steps, onDone }) {
           i++;
           l.text = prefix + s.text.slice(0, i);
           refresh();
-          if (i < s.text.length) later(step, 40 + Math.random() * 55);
-          else later(() => run(k + 1), 420);
+          if (i < s.text.length) later(step, 14 + Math.random() * 18);
+          else later(() => run(k + 1), 180);
         };
-        later(step, 350);
+        later(step, 120);
       } else {
         let j = 0;
         const next = () => {
-          if (j >= s.lines.length) { later(() => run(k + 1), 300); return; }
+          if (j >= s.lines.length) { later(() => run(k + 1), 120); return; }
           push({ ...s.lines[j++], caret: true });
-          later(next, 220);
+          later(next, 90);
         };
         next();
       }

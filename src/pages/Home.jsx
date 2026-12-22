@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import Intro from '../components/Intro.jsx';
 import ProjectCard from '../components/ProjectCard.jsx';
+import ContactSection, { ContactButtons } from '../components/Contact.jsx';
 import { Dots, ThemeToggle } from '../components/ui.jsx';
 import { projects, site } from '../lib/content.js';
 import { Rich } from '../lib/rich.jsx';
@@ -26,6 +27,7 @@ export default function Home() {
   const boot = useTimers();
   const cardRefs = useRef({});
   const sectionRef = useRef(null);
+  const contactRef = useRef(null);
   const names = projects.map((p) => p.slug);
 
   useEffect(() => { document.title = site.meta.title; }, []);
@@ -79,7 +81,14 @@ export default function Home() {
       out(cmd, [{ text: `${isCd ? 'cd' : 'open'}: no such project: ${name}`, kind: 'muted' }]);
       return;
     }
-    if (cmd === 'contact') { out(cmd, [{ text: 'opening a channel…', kind: 'accent' }]); setView('contact'); return; }
+    if (cmd === 'contact') {
+      out(cmd, [{ text: 'opening a channel…', kind: 'accent' }, { text: site.contact.email, kind: 'ink' }]);
+      setTimeout(() => {
+        contactRef.current?.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'start' });
+        contactRef.current?.querySelector('section')?.focus({ preventScroll: true });
+      }, 60);
+      return;
+    }
     if (cmd === 'theme') {
       const next = theme === 'dark' ? 'light' : 'dark';
       out(cmd, [{ text: `theme → ${next}`, kind: 'accent' }]);
@@ -125,14 +134,13 @@ export default function Home() {
     boot.clear();
     setInput('');
     run(c);
-    if (scroll) setTimeout(() => sectionRef.current?.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'start' }), 60);
+    if (scroll && c !== 'contact') setTimeout(() => sectionRef.current?.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'start' }), 60);
   };
 
   const termColor = { ink: '#E6EDF3', muted: '#8B949E', accent: '#3FB950' };
   const nav = [
     { label: 'whoami', cmd: 'whoami', on: view === 'about' },
     { label: 'ls projects', cmd: 'ls projects', on: view === 'projects' },
-    { label: 'contact', cmd: 'contact', on: view === 'contact' },
   ];
   const tryCmds = ['help', 'whoami', 'ls projects', names[0] ? `open ${names[0]}` : null, 'theme'].filter(Boolean);
   const hero = site.hero;
@@ -148,6 +156,8 @@ export default function Home() {
           {nav.map((n) => (
             <button key={n.cmd} type="button" className={`pill ${n.on ? 'is-on' : ''}`} aria-pressed={n.on} onClick={exec(n.cmd, true)}>{n.label}</button>
           ))}
+          <button type="button" className="pill" onClick={exec('contact', true)}>contact</button>
+          <a className="pill pill--accent" href={site.contact.resume} target="_blank" rel="noopener noreferrer">résumé<span className="sr-only"> (PDF, opens in a new tab)</span></a>
           <ThemeToggle />
         </nav>
       </header>
@@ -162,7 +172,10 @@ export default function Home() {
           </dl>
           <div className="hero__intro">
             <img className="hero__photo" src={hero.photo.src} alt={hero.photo.alt} width="240" height="240" />
-            <p className="hero__text"><Rich text={hero.text} /></p>
+            <div className="hero__copy">
+              <p className="hero__text"><Rich text={hero.text} /></p>
+              <ContactButtons className="hero__ctas" />
+            </div>
           </div>
         </section>
 
@@ -217,17 +230,9 @@ export default function Home() {
             </section>
           )}
 
-          {view === 'contact' && (
-            <section aria-labelledby="contact-title" className="home-section narrow center">
-              <p className="mono accent small">$ contact</p>
-              <h2 id="contact-title" className="display">{site.contact.title}</h2>
-              <div className="btn-row">
-                <a className="btn btn--solid" href={`mailto:${site.contact.email}`}>{site.contact.emailLabel}</a>
-                <a className="btn btn--outline" href={site.contact.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn<span className="sr-only"> (opens in a new tab)</span></a>
-              </div>
-            </section>
-          )}
         </div>
+
+        <div ref={contactRef}><ContactSection /></div>
       </main>
 
       <footer className="site-footer wrap">

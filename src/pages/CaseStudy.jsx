@@ -5,6 +5,7 @@ import { getProject, nextProject, site } from '../lib/content.js';
 import { Rich, plain } from '../lib/rich.jsx';
 import Blocks from '../blocks/Blocks.jsx';
 import NotFound from './NotFound.jsx';
+import ContactSection from '../components/Contact.jsx';
 
 export default function CaseStudy() {
   const { slug } = useParams();
@@ -29,6 +30,7 @@ export default function CaseStudy() {
         <nav aria-label="Case study" className="site-nav">
           <Link to="/" className="pill">cd ~</Link>
           {page.jump && <a href={`#${page.jump.to}`} className="pill">{page.jump.label}</a>}
+          <a className="pill pill--accent" href={site.contact.resume} target="_blank" rel="noopener noreferrer">résumé<span className="sr-only"> (PDF, opens in a new tab)</span></a>
           <ThemeToggle />
         </nav>
       </header>
@@ -66,6 +68,8 @@ export default function CaseStudy() {
             <Blocks blocks={s.blocks} />
           </section>
         ))}
+
+        <ContactSection id="cs-contact" />
 
         <nav aria-label="More work" className="morework">
           <Link to="/">← cd ~ (home)</Link>

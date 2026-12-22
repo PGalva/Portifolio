@@ -1,9 +1,21 @@
 {
   "_help": "Order here = order on the Home, in `ls projects` and in the 'next project' links. Set enabled to false to hide a project everywhere (its page also stops existing). The slug must match the file name content/projects/<slug>.json.",
   "projects": [
-    { "slug": "mangerco", "enabled": true },
-    { "slug": "newcomer", "enabled": true },
-    { "slug": "cafeclub", "enabled": true },
-    { "slug": "purr-shop", "enabled": false }
+    {
+      "slug": "purr-shop",
+      "enabled": true
+    },
+    {
+      "slug": "mangerco",
+      "enabled": true
+    },
+    {
+      "slug": "newcomer",
+      "enabled": true
+    },
+    {
+      "slug": "cafeclub",
+      "enabled": true
+    }
   ]
 }
