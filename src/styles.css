@@ -386,14 +386,14 @@ input:focus { outline: none; }
 .bars__track div { height: 10px; border-radius: 5px; background: #F0883E; }
 .bars__note { margin-top: 6px; padding: 14px 16px; border-radius: 10px; background: rgba(63,185,80,.12); font-size: 14px; color: #7EE787; }
 
-.sketches { gap: 12px; }
-.sketch { position: relative; text-align: left; padding: 0; border-radius: 16px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; overflow: hidden; }
+.sketches { gap: 10px; }
+.sketch { position: relative; text-align: left; padding: 0; border-radius: 12px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; overflow: hidden; }
 .sketch.is-on { border-color: var(--accent); }
-.sketch__band { display: block; height: 8px; }
-.sketch__inner { display: block; padding: 20px; }
-.sketch__name { display: block; font-size: 20px; font-weight: 700; }
-.sketch__focus { display: block; margin-top: 6px; font-size: 15px; line-height: 1.45; color: var(--muted); }
-.sketch__thumb { display: block; width: 100%; height: 110px; margin-top: 16px; border-radius: 10px; object-fit: cover; object-position: top; background: #FFFFFF; opacity: .35; transform: translateY(8px); transition: opacity .25s, transform .25s; }
+.sketch__band { display: block; height: 5px; }
+.sketch__inner { display: block; padding: 12px 14px 14px; }
+.sketch__name { display: block; font-size: 16px; font-weight: 700; }
+.sketch__focus { display: block; margin-top: 4px; font-size: 12.5px; line-height: 1.4; color: var(--muted); }
+.sketch__thumb { display: block; width: 100%; height: 62px; margin-top: 10px; border-radius: 8px; object-fit: cover; object-position: top; background: #FFFFFF; opacity: .35; transform: translateY(6px); transition: opacity .25s, transform .25s; }
 .sketch:hover .sketch__thumb, .sketch.is-on .sketch__thumb, .sketch:focus-visible .sketch__thumb { opacity: 1; transform: none; }
 .sketch-view { margin: 8px 0 0; padding: 20px; border-radius: 16px; border: 2px solid var(--line); background: var(--panel); }
 .sketch-view img { display: block; width: 100%; max-height: 640px; object-fit: contain; border-radius: 10px; background: #FFFFFF; }
