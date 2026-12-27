@@ -373,12 +373,14 @@
               {
                 "src": "/projects/purr-shop/checkout-before.webp",
                 "alt": "Before: the same cart in the earlier checkout, labelled Step 1 of 6, with the two items, the Browse Items catalogue open and the totals — no greeting and nothing remembered about the shopper.",
-                "caption": "Before — six steps, nothing remembered"
+                "caption": "Before — six steps, nothing remembered",
+                "maxWidth": "418px"
               },
               {
                 "src": "/projects/purr-shop/checkout-after.webp",
                 "alt": "After: the rebuilt cart screen, now Step 1 of 3, opening with “Welcome back, Margaret! Your address and payment are saved — checkout in 3 easy steps”, the same two items, an inline Browse Items catalogue for adding more without leaving the cart, then the totals and Continue.",
-                "caption": "After — three steps, details saved, catalogue inline"
+                "caption": "After — three steps, details saved, catalogue inline",
+                "maxWidth": "418px"
               }
             ]
           }

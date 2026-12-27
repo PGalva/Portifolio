@@ -286,7 +286,7 @@ input:focus { outline: none; }
 .callout__text { flex: 1 1 480px; font-size: 18px; line-height: 1.5; }
 .callout__text.italic { font-size: 20px; line-height: 1.45; font-weight: 500; }
 
-.figure { margin: 0; }
+.figure { margin: 0 auto; }
 .figure img { display: block; width: 100%; height: auto; border-radius: 16px; }
 .figure figcaption, .sketch-view figcaption { margin-top: 10px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--muted); }
 
